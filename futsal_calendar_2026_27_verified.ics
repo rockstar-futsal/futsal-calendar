@@ -1,0 +1,2088 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Futsal Calendar//UK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Футзал 2026-27
+X-WR-TIMEZONE:Europe/Kyiv
+BEGIN:VEVENT
+UID:54df768d-8daf-4d91-a775-7c5c60feb998@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:🇪🇸 Liga Prime - O Parrulo Ferrol vs Quesos Hidalgo Manzanares FS
+DESCRIPTION:Apertura\, тур 1. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:25057804-7c26-48ff-8530-deb9654e4b77@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:🇪🇸 Liga Prime - Catgas Energia Santa Coloma vs Illes Balears Palma Futsal
+DESCRIPTION:Apertura\, тур 1. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:0c6d3152-7061-4ea0-a9d2-f34413461899@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:🇪🇸 Liga Prime - CD Xota vs Jaén Paraíso Interior
+DESCRIPTION:Apertura\, тур 1. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:91326372-3467-48de-a4c2-c175c91d2cc8@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:🇪🇸 Liga Prime - Sur Seeds El Ejido Futsal vs Córdoba Patrimonio Humanidad
+DESCRIPTION:Apertura\, тур 1. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2edf2ede-eebc-440a-adfb-96d5c1d85db6@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:🇪🇸 Liga Prime - Viña Albali Valdepeñas vs Barça
+DESCRIPTION:Apertura\, тур 1. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5b49b1a7-f1bf-4d2f-8c7f-61f3dc2189cc@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:🇪🇸 Liga Prime - Jimbee Cartagena Costa Cálida vs Inter JP Financial
+DESCRIPTION:Apertura\, тур 1. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2c308028-a34d-4238-9dd1-69473e993d37@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:🇪🇸 Liga Prime - Wanapix vs Servigroup Peñíscola FS
+DESCRIPTION:Apertura\, тур 1. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:b5b79265-ae89-4838-afee-459b1a0a4260@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:🇪🇸 Liga Prime - Noia Portus Apostoli vs ElPozo Murcia Costa Cálida
+DESCRIPTION:Apertura\, тур 1. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a9b5036e-2068-432e-94a0-429633dbc1db@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:🇪🇸 Liga Prime - Inter JP Financial vs Sur Seeds El Ejido Futsal
+DESCRIPTION:Apertura\, тур 2. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:82cf352b-5cee-4f3c-9af6-0752ae9111e6@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:🇪🇸 Liga Prime - Barça vs Servigroup Peñíscola FS
+DESCRIPTION:Apertura\, тур 2. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:dad88907-a813-424b-a6f8-c8239baae6e7@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:🇪🇸 Liga Prime - O Parrulo Ferrol vs Catgas Energia Santa Coloma
+DESCRIPTION:Apertura\, тур 2. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:342557bd-3db8-472c-af05-73742eb2de38@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:🇪🇸 Liga Prime - Córdoba Patrimonio Humanidad vs Quesos Hidalgo Manzanares FS
+DESCRIPTION:Apertura\, тур 2. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:444f4f5f-2c33-4f26-a540-a466b83abff3@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:🇪🇸 Liga Prime - Viña Albali Valdepeñas vs CD Xota
+DESCRIPTION:Apertura\, тур 2. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:050d5e7b-1fb3-49ba-aa68-e84fa785425c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:🇪🇸 Liga Prime - Illes Balears Palma Futsal vs ElPozo Murcia Costa Cálida
+DESCRIPTION:Apertura\, тур 2. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f0c3cc6c-205b-4cf8-b179-d3ab5a88aa7c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:🇪🇸 Liga Prime - Jimbee Cartagena Costa Cálida vs Wanapix
+DESCRIPTION:Apertura\, тур 2. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:276292b6-d4e3-4adb-92a3-ea7eb448e9b2@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:🇪🇸 Liga Prime - Jaén Paraíso Interior vs Noia Portus Apostoli
+DESCRIPTION:Apertura\, тур 2. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:81a45b54-8e16-403b-82d3-ebeb4e70ea3d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:🇪🇸 Liga Prime - Quesos Hidalgo Manzanares FS vs Catgas Energia Santa Coloma
+DESCRIPTION:Apertura\, тур 3. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:e21c89b8-4378-46c5-a279-5efb4bd01b9a@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:🇪🇸 Liga Prime - Wanapix vs O Parrulo Ferrol
+DESCRIPTION:Apertura\, тур 3. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:69528e1a-7bb3-4e84-8385-fe36e562cd64@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:🇪🇸 Liga Prime - Jaén Paraíso Interior vs Inter JP Financial
+DESCRIPTION:Apertura\, тур 3. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:4f701bc8-bc2c-4870-a929-b462e483a71f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:🇪🇸 Liga Prime - Noia Portus Apostoli vs Sur Seeds El Ejido Futsal
+DESCRIPTION:Apertura\, тур 3. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:357839de-eb2c-48a7-bfbe-8a014c6ad1ba@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:🇪🇸 Liga Prime - ElPozo Murcia Costa Cálida vs Córdoba Patrimonio Humanidad
+DESCRIPTION:Apertura\, тур 3. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:e4f05e63-a4f1-47a8-b893-878ddf69fb23@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:🇪🇸 Liga Prime - Barça vs Jimbee Cartagena Costa Cálida
+DESCRIPTION:Apertura\, тур 3. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:7a5c775c-a425-4956-953f-4f88bb4129b4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:🇪🇸 Liga Prime - Servigroup Peñíscola FS vs Viña Albali Valdepeñas
+DESCRIPTION:Apertura\, тур 3. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2391abba-cea3-49a1-a4ab-058afb99434c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:🇪🇸 Liga Prime - CD Xota vs Illes Balears Palma Futsal
+DESCRIPTION:Apertura\, тур 3. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d772ece2-3984-4fe5-842d-771418262c28@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:🇪🇸 Liga Prime - Noia Portus Apostoli vs Barça
+DESCRIPTION:Apertura\, тур 4. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:1a8df1fa-e9f6-41c6-b340-3c2c0adc415f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:🇪🇸 Liga Prime - Catgas Energia Santa Coloma vs Wanapix
+DESCRIPTION:Apertura\, тур 4. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:298fa1c0-d37f-4b0f-a442-1448f1fba2c9@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:🇪🇸 Liga Prime - Inter JP Financial vs ElPozo Murcia Costa Cálida
+DESCRIPTION:Apertura\, тур 4. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f949860e-b16a-43ba-9196-e867a9767e79@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:🇪🇸 Liga Prime - Sur Seeds El Ejido Futsal vs CD Xota
+DESCRIPTION:Apertura\, тур 4. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:46bf4e2d-8128-41cf-ade2-de473b7e11b8@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:🇪🇸 Liga Prime - Illes Balears Palma Futsal vs Servigroup Peñíscola FS
+DESCRIPTION:Apertura\, тур 4. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:972ea588-8401-49ca-8ae9-87b371d6911a@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:🇪🇸 Liga Prime - Quesos Hidalgo Manzanares FS vs Jimbee Cartagena Costa Cálida
+DESCRIPTION:Apertura\, тур 4. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:55210149-c7c4-4ac0-ad58-a47be37c5ab2@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:🇪🇸 Liga Prime - O Parrulo Ferrol vs Viña Albali Valdepeñas
+DESCRIPTION:Apertura\, тур 4. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:3ee48203-e79f-4324-9022-34507ea0bfb3@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:🇪🇸 Liga Prime - Córdoba Patrimonio Humanidad vs Jaén Paraíso Interior
+DESCRIPTION:Apertura\, тур 4. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d5bc526c-3e1a-4e5a-9625-e3a8c9d72fd8@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:🇪🇸 Liga Prime - Servigroup Peñíscola FS vs Córdoba Patrimonio Humanidad
+DESCRIPTION:Apertura\, тур 5. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:3df87e2d-e724-4545-811b-6b2cb7ccdcb4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:🇪🇸 Liga Prime - ElPozo Murcia Costa Cálida vs Quesos Hidalgo Manzanares FS
+DESCRIPTION:Apertura\, тур 5. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a4c51287-fc22-4865-b7e4-283d402bb208@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:🇪🇸 Liga Prime - Illes Balears Palma Futsal vs O Parrulo Ferrol
+DESCRIPTION:Apertura\, тур 5. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:e010710b-a216-42a9-97f6-f72882e4662c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:🇪🇸 Liga Prime - Jaén Paraíso Interior vs Sur Seeds El Ejido Futsal
+DESCRIPTION:Apertura\, тур 5. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:b60af563-df99-4aa3-80e3-721fcb73c1fc@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:🇪🇸 Liga Prime - Barça vs CD Xota
+DESCRIPTION:Apertura\, тур 5. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:1d52a65c-4641-4754-956f-e7ca934635c7@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:🇪🇸 Liga Prime - Viña Albali Valdepeñas vs Catgas Energia Santa Coloma
+DESCRIPTION:Apertura\, тур 5. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:02c2a106-6578-4368-96b1-b03524a169ce@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:🇪🇸 Liga Prime - Wanapix vs Inter JP Financial
+DESCRIPTION:Apertura\, тур 5. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d8052331-a88c-41b8-a293-5905e0ac6fb9@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:🇪🇸 Liga Prime - Jimbee Cartagena Costa Cálida vs Noia Portus Apostoli
+DESCRIPTION:Apertura\, тур 5. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f34ed2ee-0080-466c-8c26-0cb217a8fd4f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:🇪🇸 Liga Prime - Sur Seeds El Ejido Futsal vs Barça
+DESCRIPTION:Apertura\, тур 6. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:ea22990f-d205-4d74-aef3-4bc5650dcf99@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:🇪🇸 Liga Prime - Quesos Hidalgo Manzanares FS vs Illes Balears Palma Futsal
+DESCRIPTION:Apertura\, тур 6. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2df84f1b-1040-47e0-9a43-c892d2b03bda@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:🇪🇸 Liga Prime - Córdoba Patrimonio Humanidad vs Jimbee Cartagena Costa Cálida
+DESCRIPTION:Apertura\, тур 6. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:65d47cf5-eb2e-4938-8134-7ed606f90cd5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:🇪🇸 Liga Prime - CD Xota vs Wanapix
+DESCRIPTION:Apertura\, тур 6. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f08b9e53-6e00-485f-930e-393de6b7cb8d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:🇪🇸 Liga Prime - Inter JP Financial vs Viña Albali Valdepeñas
+DESCRIPTION:Apertura\, тур 6. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d194b4ae-f7f2-43f3-8a75-82d061ff9a2f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:🇪🇸 Liga Prime - Catgas Energia Santa Coloma vs ElPozo Murcia Costa Cálida
+DESCRIPTION:Apertura\, тур 6. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:43e3e9ef-8843-4a38-b502-456b16769ea8@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:🇪🇸 Liga Prime - O Parrulo Ferrol vs Jaén Paraíso Interior
+DESCRIPTION:Apertura\, тур 6. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:1e6d16f9-c027-49a7-9452-5c3c83f8edb1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:🇪🇸 Liga Prime - Noia Portus Apostoli vs Servigroup Peñíscola FS
+DESCRIPTION:Apertura\, тур 6. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2973f7dd-dba9-40c2-bf4b-47991d99ca11@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:🇪🇸 Liga Prime - Viña Albali Valdepeñas vs Córdoba Patrimonio Humanidad
+DESCRIPTION:Apertura\, тур 7. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5ad3fffd-74ff-418c-a37d-9848b6856aaf@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:🇪🇸 Liga Prime - Jimbee Cartagena Costa Cálida vs Catgas Energia Santa Coloma
+DESCRIPTION:Apertura\, тур 7. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:ff5256ee-5b53-4523-ba4b-1567f8f7532a@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:🇪🇸 Liga Prime - Servigroup Peñíscola FS vs Inter JP Financial
+DESCRIPTION:Apertura\, тур 7. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:bcb81d2f-480b-4a1f-a11c-480432de552d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:🇪🇸 Liga Prime - Wanapix vs ElPozo Murcia Costa Cálida
+DESCRIPTION:Apertura\, тур 7. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:fc5ce05c-16ac-43f5-bad0-26fe7bf979c4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:🇪🇸 Liga Prime - Jaén Paraíso Interior vs Quesos Hidalgo Manzanares FS
+DESCRIPTION:Apertura\, тур 7. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:202279ce-f770-4c81-bc1a-2bc68f81f653@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:🇪🇸 Liga Prime - Illes Balears Palma Futsal vs Sur Seeds El Ejido Futsal
+DESCRIPTION:Apertura\, тур 7. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:de9b9698-7f4b-4197-a527-7f0c2510ec38@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:🇪🇸 Liga Prime - CD Xota vs Noia Portus Apostoli
+DESCRIPTION:Apertura\, тур 7. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:cce6a048-9ddb-47c1-a4b2-373d93e6760d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:🇪🇸 Liga Prime - Barça vs O Parrulo Ferrol
+DESCRIPTION:Apertura\, тур 7. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:37c946fe-6880-4ef0-a13e-f4ede7508022@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🇪🇸 Liga Prime - O Parrulo Ferrol vs Servigroup Peñíscola FS
+DESCRIPTION:Apertura\, тур 8. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:4b9fbf8a-ff42-4dd3-9ace-8206c748cbd0@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🇪🇸 Liga Prime - Noia Portus Apostoli vs Illes Balears Palma Futsal
+DESCRIPTION:Apertura\, тур 8. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:14fcb7b2-2d94-41a3-81a5-8880386644b6@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🇪🇸 Liga Prime - Catgas Energia Santa Coloma vs Jaén Paraíso Interior
+DESCRIPTION:Apertura\, тур 8. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:35f39991-3927-48a5-a2b6-ff1801d61015@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🇪🇸 Liga Prime - ElPozo Murcia Costa Cálida vs Barça
+DESCRIPTION:Apertura\, тур 8. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:4323cd18-14d7-442e-8792-90062d74aad5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🇪🇸 Liga Prime - Quesos Hidalgo Manzanares FS vs Viña Albali Valdepeñas
+DESCRIPTION:Apertura\, тур 8. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:03b2d368-35db-4e25-acad-983bf8945367@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🇪🇸 Liga Prime - Inter JP Financial vs CD Xota
+DESCRIPTION:Apertura\, тур 8. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:e87f1aff-ddc8-44de-85e7-6d1d932153b3@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🇪🇸 Liga Prime - Sur Seeds El Ejido Futsal vs Jimbee Cartagena Costa Cálida
+DESCRIPTION:Apertura\, тур 8. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2c6c82e6-a495-434b-880c-af419b264910@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🇪🇸 Liga Prime - Córdoba Patrimonio Humanidad vs Wanapix
+DESCRIPTION:Apertura\, тур 8. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:47314efc-f8f9-482a-980b-9e0eed5ca319@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🇪🇸 Liga Prime - Sur Seeds El Ejido Futsal vs Catgas Energia Santa Coloma
+DESCRIPTION:Apertura\, тур 9. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a12ddeff-3f2f-4fe1-8a0b-948e6aeb3d73@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🇪🇸 Liga Prime - Servigroup Peñíscola FS vs ElPozo Murcia Costa Cálida
+DESCRIPTION:Apertura\, тур 9. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f36376-4a9c-427e-8603-c3451e083785@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🇪🇸 Liga Prime - CD Xota vs O Parrulo Ferrol
+DESCRIPTION:Apertura\, тур 9. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:028801b2-10ea-47b2-aa14-fc6ce789cc94@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🇪🇸 Liga Prime - Illes Balears Palma Futsal vs Inter JP Financial
+DESCRIPTION:Apertura\, тур 9. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:1726e0dc-11fe-41cd-b68d-d9b5641e6ffe@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🇪🇸 Liga Prime - Viña Albali Valdepeñas vs Noia Portus Apostoli
+DESCRIPTION:Apertura\, тур 9. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:779e7e1f-4255-4d90-918f-56c284f349c5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🇪🇸 Liga Prime - Jimbee Cartagena Costa Cálida vs Jaén Paraíso Interior
+DESCRIPTION:Apertura\, тур 9. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:e8d9057d-a208-4c44-ab78-759745be1664@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🇪🇸 Liga Prime - Barça vs Córdoba Patrimonio Humanidad
+DESCRIPTION:Apertura\, тур 9. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:99ddd588-eeae-44d4-8ef0-cccec04d906c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🇪🇸 Liga Prime - Wanapix vs Quesos Hidalgo Manzanares FS
+DESCRIPTION:Apertura\, тур 9. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d04dfa72-9415-4276-a04b-b024b0d9822d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:🇪🇸 Liga Prime - Illes Balears Palma Futsal vs Viña Albali Valdepeñas
+DESCRIPTION:Apertura\, тур 10. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5079395f-4fba-4afd-9890-e6e05425691d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:🇪🇸 Liga Prime - Catgas Energia Santa Coloma vs CD Xota
+DESCRIPTION:Apertura\, тур 10. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:7937d716-bd43-41f8-9fe8-e81e50a465bb@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:🇪🇸 Liga Prime - Inter JP Financial vs Noia Portus Apostoli
+DESCRIPTION:Apertura\, тур 10. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:b148ae18-bc20-4166-80ab-de33949db629@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:🇪🇸 Liga Prime - ElPozo Murcia Costa Cálida vs Sur Seeds El Ejido Futsal
+DESCRIPTION:Apertura\, тур 10. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:6abef6bd-ec04-4911-822d-635642c760ef@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:🇪🇸 Liga Prime - O Parrulo Ferrol vs Córdoba Patrimonio Humanidad
+DESCRIPTION:Apertura\, тур 10. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:4fcdcae2-d8e0-4329-819d-7206652a6f59@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:🇪🇸 Liga Prime - Quesos Hidalgo Manzanares FS vs Barça
+DESCRIPTION:Apertura\, тур 10. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a3522946-3077-4e8f-939e-f2e8d84dd24f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:🇪🇸 Liga Prime - Jaén Paraíso Interior vs Wanapix
+DESCRIPTION:Apertura\, тур 10. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:7a8c5b69-12f5-411a-a54d-9ed67f979397@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:🇪🇸 Liga Prime - Servigroup Peñíscola FS vs Jimbee Cartagena Costa Cálida
+DESCRIPTION:Apertura\, тур 10. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5fee5957-9b47-4896-917a-634a4b41af8d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🇪🇸 Liga Prime - Viña Albali Valdepeñas vs Wanapix
+DESCRIPTION:Apertura\, тур 11. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a395dd51-42e2-47d9-b1a7-d90a24d3c844@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🇪🇸 Liga Prime - Córdoba Patrimonio Humanidad vs Illes Balears Palma Futsal
+DESCRIPTION:Apertura\, тур 11. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:038ded99-4352-48ef-8a56-76f920c38cc0@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🇪🇸 Liga Prime - Jimbee Cartagena Costa Cálida vs ElPozo Murcia Costa Cálida
+DESCRIPTION:Apertura\, тур 11. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:4b25b518-f30b-4a3c-bda0-dfe02e1b908b@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🇪🇸 Liga Prime - CD Xota vs Servigroup Peñíscola FS
+DESCRIPTION:Apertura\, тур 11. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:28ce0cd8-ea32-4ee5-84d6-513e033c35a9@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🇪🇸 Liga Prime - Noia Portus Apostoli vs Quesos Hidalgo Manzanares FS
+DESCRIPTION:Apertura\, тур 11. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:c769f555-92a6-461f-bd4f-6468f468afe6@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🇪🇸 Liga Prime - Inter JP Financial vs Catgas Energia Santa Coloma
+DESCRIPTION:Apertura\, тур 11. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:b57a01e7-f3f5-4a16-a3dd-8d70e1cf78c1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🇪🇸 Liga Prime - Barça vs Jaén Paraíso Interior
+DESCRIPTION:Apertura\, тур 11. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f9487abd-1ccf-4fdc-b3df-125aaaefd487@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🇪🇸 Liga Prime - Sur Seeds El Ejido Futsal vs O Parrulo Ferrol
+DESCRIPTION:Apertura\, тур 11. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:3c7e8c0c-259d-40c9-ad01-9ae49b67c872@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🇪🇸 Liga Prime - ElPozo Murcia Costa Cálida vs Viña Albali Valdepeñas
+DESCRIPTION:Apertura\, тур 12. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:501408cd-fb6e-4aac-8fef-02253ad78f58@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🇪🇸 Liga Prime - Córdoba Patrimonio Humanidad vs CD Xota
+DESCRIPTION:Apertura\, тур 12. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:bf7d3a02-7743-422d-a65f-979e0b9d7e5d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🇪🇸 Liga Prime - Catgas Energia Santa Coloma vs Noia Portus Apostoli
+DESCRIPTION:Apertura\, тур 12. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f2b25be6-c719-491d-96ec-589102618531@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🇪🇸 Liga Prime - Illes Balears Palma Futsal vs Barça
+DESCRIPTION:Apertura\, тур 12. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:fb914454-2452-4df1-a30d-ec5af38e6673@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🇪🇸 Liga Prime - Quesos Hidalgo Manzanares FS vs Inter JP Financial
+DESCRIPTION:Apertura\, тур 12. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:50389153-415f-4a16-a8ce-bf358a06a7f3@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🇪🇸 Liga Prime - Wanapix vs Sur Seeds El Ejido Futsal
+DESCRIPTION:Apertura\, тур 12. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5546d527-caf4-43aa-add5-8d8b8867d840@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🇪🇸 Liga Prime - Jaén Paraíso Interior vs Servigroup Peñíscola FS
+DESCRIPTION:Apertura\, тур 12. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:eec5c50e-e17d-41ff-bbb3-2e8cdc067144@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🇪🇸 Liga Prime - O Parrulo Ferrol vs Jimbee Cartagena Costa Cálida
+DESCRIPTION:Apertura\, тур 12. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:7b8133b1-b8c1-4585-97d4-0f8dc143a1e5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🇪🇸 Liga Prime - ElPozo Murcia Costa Cálida vs CD Xota
+DESCRIPTION:Apertura\, тур 13. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:b9ab8222-8d2d-443b-ad3a-67364a60d696@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🇪🇸 Liga Prime - Inter JP Financial vs O Parrulo Ferrol
+DESCRIPTION:Apertura\, тур 13. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f2d166b3-59ad-4721-a37c-ae6b06f7fd1a@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🇪🇸 Liga Prime - Viña Albali Valdepeñas vs Jaén Paraíso Interior
+DESCRIPTION:Apertura\, тур 13. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:793c9c1c-c8aa-4723-bf15-fd7aa6bc4223@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🇪🇸 Liga Prime - Noia Portus Apostoli vs Córdoba Patrimonio Humanidad
+DESCRIPTION:Apertura\, тур 13. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a34aab49-109a-4b62-9b9a-83abfcecc631@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🇪🇸 Liga Prime - Barça vs Wanapix
+DESCRIPTION:Apertura\, тур 13. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:c7768a01-4e11-4e38-b4c1-d36947475241@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🇪🇸 Liga Prime - Sur Seeds El Ejido Futsal vs Quesos Hidalgo Manzanares FS
+DESCRIPTION:Apertura\, тур 13. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:250f0266-cc14-4ca6-9d09-26425bf56a99@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🇪🇸 Liga Prime - Jimbee Cartagena Costa Cálida vs Illes Balears Palma Futsal
+DESCRIPTION:Apertura\, тур 13. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:9dc65ab7-7b66-425a-8c2c-788744a71a1c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🇪🇸 Liga Prime - Servigroup Peñíscola FS vs Catgas Energia Santa Coloma
+DESCRIPTION:Apertura\, тур 13. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:fc26ccff-29d9-422d-9922-ee8341f5b26b@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🇪🇸 Liga Prime - CD Xota vs Jimbee Cartagena Costa Cálida
+DESCRIPTION:Apertura\, тур 14. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:b5121102-d7cc-48af-9e61-eac33609847d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🇪🇸 Liga Prime - Barça vs Inter JP Financial
+DESCRIPTION:Apertura\, тур 14. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5134d4e7-fbac-4f4f-81ca-79fd1f2a2fc4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🇪🇸 Liga Prime - Jaén Paraíso Interior vs ElPozo Murcia Costa Cálida
+DESCRIPTION:Apertura\, тур 14. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:ae702745-810b-4a21-bd92-f5b7d180587a@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🇪🇸 Liga Prime - Córdoba Patrimonio Humanidad vs Catgas Energia Santa Coloma
+DESCRIPTION:Apertura\, тур 14. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:01401c35-5fc9-4226-8141-5b1983ce25f0@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🇪🇸 Liga Prime - O Parrulo Ferrol vs Noia Portus Apostoli
+DESCRIPTION:Apertura\, тур 14. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:311423ac-b0df-4d06-85e9-5ad84bd23e1f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🇪🇸 Liga Prime - Servigroup Peñíscola FS vs Quesos Hidalgo Manzanares FS
+DESCRIPTION:Apertura\, тур 14. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:55cdd4a6-ac02-4f0a-8d4b-7c9dc365edf8@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🇪🇸 Liga Prime - Viña Albali Valdepeñas vs Sur Seeds El Ejido Futsal
+DESCRIPTION:Apertura\, тур 14. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:93aa934f-c4f8-41cd-9f00-a417095f2f04@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🇪🇸 Liga Prime - Wanapix vs Illes Balears Palma Futsal
+DESCRIPTION:Apertura\, тур 14. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:239bdc2f-d839-4780-b134-fb22282c503b@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🇪🇸 Liga Prime - Noia Portus Apostoli vs Wanapix
+DESCRIPTION:Apertura\, тур 15. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:3b34f27b-2b32-47de-bda5-e74aa507c8f8@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🇪🇸 Liga Prime - Jimbee Cartagena Costa Cálida vs Viña Albali Valdepeñas
+DESCRIPTION:Apertura\, тур 15. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:c77abc74-4f4d-498c-8c27-75d67a9b7953@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🇪🇸 Liga Prime - Illes Balears Palma Futsal vs Jaén Paraíso Interior
+DESCRIPTION:Apertura\, тур 15. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:0b003c61-8a0b-46a0-b0b3-ae1792372151@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🇪🇸 Liga Prime - Quesos Hidalgo Manzanares FS vs CD Xota
+DESCRIPTION:Apertura\, тур 15. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:c3b40ceb-22eb-4009-921c-5aff76413a71@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🇪🇸 Liga Prime - Sur Seeds El Ejido Futsal vs Servigroup Peñíscola FS
+DESCRIPTION:Apertura\, тур 15. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:8e81701f-02de-49a1-a7fa-a7dc4fafe3b4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🇪🇸 Liga Prime - ElPozo Murcia Costa Cálida vs O Parrulo Ferrol
+DESCRIPTION:Apertura\, тур 15. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:453931b5-0f23-4e70-915d-a9b2cfca8352@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🇪🇸 Liga Prime - Catgas Energia Santa Coloma vs Barça
+DESCRIPTION:Apertura\, тур 15. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:ef8182b9-5ab5-418a-a10d-1e25ff7a00c1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🇪🇸 Liga Prime - Inter JP Financial vs Córdoba Patrimonio Humanidad
+DESCRIPTION:Apertura\, тур 15. Час ще не підтверджений.
+END:VEVENT
+BEGIN:VEVENT
+UID:edd060e4-9683-433a-b98e-f94a7778bf23@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs FC Famalicão
+DESCRIPTION:Регулярна фаза\, тур 1. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:081c7a7e-b40b-40c3-966b-2477000b0826@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:🇵🇹 Liga Placard - SCU Torreense vs Elétrico
+DESCRIPTION:Регулярна фаза\, тур 1. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:65252c30-8c19-49be-bf0c-2686f5a51dc0@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:🇵🇹 Liga Placard - AD Fundão vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 1. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:aa3d7340-9668-444d-aacf-c8ddbf2f9b18@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:🇵🇹 Liga Placard - CR Leões Porto Salvo vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 1. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2f7b55aa-c34a-486e-ba06-2ceb83c149bd@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 1. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:36522db3-ad75-4127-a4be-c384a7bae8e4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 1. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:c633ef49-30b3-41db-a6c4-eb24690ae18a@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 2. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:28a8bca1-8d4b-4c0e-863f-30fe1b3316e1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 2. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:bab3c68d-633b-42a6-ac94-632e014528ba@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 2. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:244ce1e6-5ec2-4478-a3c6-3fdef6a83a5f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 2. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:cea08223-ef44-43f4-9dc7-f4d9f2ba43ae@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 2. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:94b76bb9-0994-47cc-ad56-45795801d329@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 2. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d10859f1-4a22-4849-a942-bb61f073811d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs Elétrico
+DESCRIPTION:Регулярна фаза\, тур 3. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:fa663599-2fe1-41c0-b058-1c28da69eb81@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 3. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:1a3c31b8-3b5d-4b2c-b782-f5a887d8db30@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:🇵🇹 Liga Placard - SCU Torreense vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 3. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:42d38892-1a83-451d-b32c-aaab942b4e5f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:🇵🇹 Liga Placard - AD Fundão vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 3. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:56db0e91-3681-4a22-b065-785fee3f4e6a@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:🇵🇹 Liga Placard - CR Leões Porto Salvo vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 3. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:c8868313-ce65-46c7-a300-219d9dfe543b@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 3. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:406061e4-b3ec-45cb-846b-a43bef77fe66@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 4. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:b16952e7-5c2a-4366-b4bf-cd3bd81eaa9b@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs FC Famalicão
+DESCRIPTION:Регулярна фаза\, тур 4. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f649f756-707e-4fca-a432-b9516d9850c5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 4. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:186d2023-0096-49f9-a15b-4cd89c2a6855@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 4. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d2509cc2-2c52-446b-8fc0-11a16ab5d6d9@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 4. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5f76d3fc-ebdc-4b5f-be95-bd188c5a3057@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 4. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5db996ce-43d7-4a75-9902-78497a047907@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 5. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a5b67d3c-7154-42cf-a1d8-cdc50da66377@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 5. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d70ac6b0-b468-467a-a0a0-858f7be8faa5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 5. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:9b2fe5a2-d023-402c-b079-fc317690e55c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:🇵🇹 Liga Placard - SCU Torreense vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 5. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a360a0aa-ad79-4123-8a96-ea1a6f0b99ca@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:🇵🇹 Liga Placard - AD Fundão vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 5. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd96541-161b-44f4-b74c-b4254eef661e@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 5. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:92705a07-e923-41fb-86b9-c22bb3e7ebde@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 6. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:142982f9-cdef-463c-89ec-7ebc34ace2c8@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs Elétrico
+DESCRIPTION:Регулярна фаза\, тур 6. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:6bcaa0fb-206f-4a0a-88a1-02644547f9d3@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs FC Famalicão
+DESCRIPTION:Регулярна фаза\, тур 6. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:c30cf5a4-7411-4005-99f6-55bbb90297cb@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 6. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f81c7ab9-a3b9-48d3-8703-7c2de4d9f2ae@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 6. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:dafe0f20-9da7-4cc8-bcde-8294c75bcd2d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:🇵🇹 Liga Placard - CR Leões Porto Salvo vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 6. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d684fab8-e1eb-4fd8-8890-d7bae4181fda@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 7. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a1ff374b-5427-499b-bcc1-7ba88d64af3f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 7. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:75f93880-5258-4f93-8d54-9a391879ddf1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 7. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:9937156f-d918-483c-8e3e-345bc1f05bab@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 7. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:81beef34-6ad5-4d99-8b8a-0dc480dacae4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:🇵🇹 Liga Placard - SCU Torreense vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 7. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:09aa8af1-918d-4e9a-a5d4-b6afc47e82de@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 7. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f20edb64-3357-49a1-9fe3-93c5c3e99a8f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 8. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:49ec7b24-c3dd-406d-a5ca-8950e7d747e3@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 8. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:b26e696e-85ee-4bbc-b6ce-8299036ae164@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs FC Famalicão
+DESCRIPTION:Регулярна фаза\, тур 8. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2eed4de6-6373-4bec-9095-8a1053eaaf50@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs Elétrico
+DESCRIPTION:Регулярна фаза\, тур 8. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:54b43417-f7e6-4ac5-9fa1-e7a4f6e97382@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:🇵🇹 Liga Placard - CR Leões Porto Salvo vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 8. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a7d0129b-04fb-4222-881d-1a06c990c066@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:🇵🇹 Liga Placard - AD Fundão vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 8. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f7873a31-68da-47b9-ac0b-f9fd6844597d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 9. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:e68aa15b-af75-47d6-a01c-2b237d9adc3f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 9. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:35921a7d-12e3-4ee3-8f16-73d24cd52f00@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 9. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:85a9d3b9-0ef8-42bb-ab18-4b0da433554b@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 9. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:1b12c453-0d67-4f8a-9a2d-67e0d873de32@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 9. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d1d0b30e-d049-4a19-bb18-a9ee65c8c6d1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 9. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:fbd347f5-c0a3-426e-a94a-9ef584a46e7a@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 10. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:100cbd44-f351-4902-ae59-8400a3927b0e@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 10. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:14828607-b183-45f3-b381-407457737bb1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 10. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:4895ee0f-24b0-4a1f-8b5d-e8bdaeb2487c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 10. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d975c00f-5011-44cc-abc5-60ba87b7fbee@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 10. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f30f39a7-e9c3-4d0b-9197-48cff06dc705@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 10. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:25135704-3da6-4468-a2c7-1264ca1512d0@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:🇵🇹 Liga Placard - CR Leões Porto Salvo vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 11. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:38ee1547-2993-4187-80ec-9ae3070c1967@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 11. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:3f35f04e-fb3f-4095-84d4-5798a5597e73@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 11. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f82fbc73-5943-4c80-a824-a4f550224da3@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 11. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:ef4f8c6a-ac91-443c-a6df-1c5e947103ff@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 11. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:11278a4d-23ee-4293-b2a2-8b71d95e2d61@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 11. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:233f1a14-5124-44e2-b74b-7ed990208dd4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 12. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:22749929-abb7-4a3c-abc1-6131890d5350@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 12. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:53247685-6b19-426a-81bd-6fa9954aaa66@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 12. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:1541d662-ecc1-4ac5-a71e-73b9f06c0c0d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 12. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:bcac8fdb-d16f-4966-ab7a-5ffabfd44306@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 12. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:dd1dddf7-28bf-473a-aee7-ecfd37ce5e27@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 12. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:3438a53e-bbd6-4f72-8b86-db8d2ae871b1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs FC Famalicão
+DESCRIPTION:Регулярна фаза\, тур 13. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:21e3b93f-0c8d-4b02-94d0-8038c8266ac4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🇵🇹 Liga Placard - SCU Torreense vs Elétrico
+DESCRIPTION:Регулярна фаза\, тур 13. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b363705-45aa-45aa-ae21-27f8b87c4cd5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🇵🇹 Liga Placard - AD Fundão vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 13. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:134366cc-9162-41ee-92cd-9517275752bc@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🇵🇹 Liga Placard - CR Leões Porto Salvo vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 13. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:8b9d1607-8b57-4d5c-a001-55d03c6d4acf@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 13. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:8280d729-1b83-42c9-8f1f-eb4f59b434e6@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 13. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:36242b54-6253-447f-9b53-d99ddc4c69fc@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 14. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:18f3cf08-bbbf-49c8-8050-6683143b3234@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 14. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:ea35bf43-20ac-47b7-b81f-e486c30885a2@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 14. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:c9bbbfca-bba0-44f2-aa08-8d73c051ac5f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 14. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:aab7592c-2fa6-4af8-a42d-7ab76d420c48@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 14. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:47bad073-f4fc-4104-b553-55d4a6107e2e@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 14. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:e21583ca-7e0f-4e3a-ba2e-853d4f39a66e@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs Elétrico
+DESCRIPTION:Регулярна фаза\, тур 15. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:bbd399bd-b72d-4a3c-bd2f-0674b89be08f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 15. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:10fe49b7-08f8-40af-be41-65c048414e59@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🇵🇹 Liga Placard - SCU Torreense vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 15. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:055df7ad-0b1b-430f-9c59-074b047c45d8@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🇵🇹 Liga Placard - AD Fundão vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 15. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:865f0e33-5c75-4554-855c-f3fdb0e7dca4@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🇵🇹 Liga Placard - CR Leões Porto Salvo vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 15. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2f50e5b4-9b50-486b-bba9-97ce07e554ab@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 15. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:ce9955e3-fb5d-4c4e-88b5-003fd7175ce6@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 16. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:36e645c6-3449-4167-bb9c-1783e52e7207@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs FC Famalicão
+DESCRIPTION:Регулярна фаза\, тур 16. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:662d7930-f237-4fca-b258-e87bb85d440e@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 16. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:cdc441a7-223e-4673-9a07-5fbaa54fe3f5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 16. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:99542ae4-2009-4a88-b7b1-2a8555d0de82@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 16. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:7adcb6ed-811f-468e-b6d6-318d88f5abbb@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 16. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:ed332242-9cac-4cc0-9ec5-fb1a1db155c3@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 17. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:dc35fa04-270b-4443-b73c-d450948b29b5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 17. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:418052ef-c86c-4aae-a4c7-b7c0dcb42b9c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 17. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d10c1a00-ac04-42ff-a78f-609f0c76db4c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🇵🇹 Liga Placard - SCU Torreense vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 17. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:4e62b0ef-8db9-462a-a8cc-5f84c2b95131@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🇵🇹 Liga Placard - AD Fundão vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 17. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:40fbf3dd-8c1e-43af-a0b0-60920451e660@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 17. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f7fd8dca-a264-442f-b425-b1280a377995@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 18. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:3be2e9cd-1c33-4590-b834-2dec9203f4bd@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs Elétrico
+DESCRIPTION:Регулярна фаза\, тур 18. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:403f59df-764f-44b0-93ad-7e21047ab34f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs FC Famalicão
+DESCRIPTION:Регулярна фаза\, тур 18. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:cec7fe38-8132-4afb-a088-34b1aeafdb4c@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 18. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:7550be1a-89d2-47ec-86a6-1680e1519cfd@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 18. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:cb23c18b-e6b6-48f3-b596-1bc6955e2cd1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🇵🇹 Liga Placard - CR Leões Porto Salvo vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 18. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:6afc3219-d40d-4a5a-be77-53477bd5dba1@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 19. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f116f9a9-3113-4e44-a41b-fd275a9c3874@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 19. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f00e424d-7ac7-4c7c-8975-316fc4af5d93@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 19. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:091e7a62-6ad3-47f8-a50d-996b4684814f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 19. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:08d7376f-0759-430f-85ad-84afb1b49ec7@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🇵🇹 Liga Placard - SCU Torreense vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 19. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:0e3db502-12da-4c70-8dd9-e1ad26ce1e5f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 19. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:968bd269-e41f-4589-a5a9-7086dfdb5bf9@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 20. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:8047ca92-def5-451c-aed1-8d034e7b0d68@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 20. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:79c8ed45-7dcc-4222-9730-15b612411707@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs FC Famalicão
+DESCRIPTION:Регулярна фаза\, тур 20. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:d04501ae-ace3-4811-abdd-1b7d4ab26dd2@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs Elétrico
+DESCRIPTION:Регулярна фаза\, тур 20. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:67883a0d-5852-4682-afa7-3855f0b5432b@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🇵🇹 Liga Placard - CR Leões Porto Salvo vs Rio Ave FC
+DESCRIPTION:Регулярна фаза\, тур 20. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:5a736419-31c8-4969-8622-fda2c1bf251f@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🇵🇹 Liga Placard - AD Fundão vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 20. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f6597813-5378-4c7c-9742-a5c202d8c151@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🇵🇹 Liga Placard - SC Ferreira do Zêzere vs UP Venda Nova
+DESCRIPTION:Регулярна фаза\, тур 21. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:08fd183a-8e6d-429f-bcd5-fb0dec039f69@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🇵🇹 Liga Placard - SC Braga vs Portimonense SC
+DESCRIPTION:Регулярна фаза\, тур 21. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:9fb19c06-d7e3-4083-99b4-1ca8c5dba41e@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs SL Benfica
+DESCRIPTION:Регулярна фаза\, тур 21. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:2ba7ff32-bf6a-4c98-ae41-45e74048ced5@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 21. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:adf1e1ae-bbbb-4795-b38e-7e8fb6526704@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 21. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:38bb8aa2-2c69-469d-aaa0-f561a1d6d26d@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🇵🇹 Liga Placard - Sporting CP vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 21. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:4a468224-84af-4740-832c-322fcadf80f7@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🇵🇹 Liga Placard - UP Venda Nova vs CR Leões Porto Salvo
+DESCRIPTION:Регулярна фаза\, тур 22. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:df46a5e3-08a5-4a55-9bfb-c48fccb25047@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🇵🇹 Liga Placard - Portimonense SC vs SC Ferreira do Zêzere
+DESCRIPTION:Регулярна фаза\, тур 22. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:f2de10f0-d234-407a-9d9c-8a0d40b6dcee@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🇵🇹 Liga Placard - SL Benfica vs SC Braga
+DESCRIPTION:Регулярна фаза\, тур 22. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:4dd60087-7cc2-4cce-81c3-8b40b8ed3afd@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🇵🇹 Liga Placard - Elétrico vs AD Fundão
+DESCRIPTION:Регулярна фаза\, тур 22. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:1807d154-7342-4d0d-8e84-ab3d5510622a@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🇵🇹 Liga Placard - FC Famalicão vs SCU Torreense
+DESCRIPTION:Регулярна фаза\, тур 22. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:a7c1e227-d456-423e-a18d-b3422b9b81b9@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🇵🇹 Liga Placard - Rio Ave FC vs Sporting CP
+DESCRIPTION:Регулярна фаза\, тур 22. Конкретний час матчу може бути змінений.
+END:VEVENT
+BEGIN:VEVENT
+UID:88acf6f9-3074-4442-a50b-befb96174be8@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260831
+SUMMARY:🏆 UEFA Futsal Champions League - Preliminary Round
+DESCRIPTION:Офіційне вікно UEFA\; точні пари/час залежать від жеребкування та організатора.
+END:VEVENT
+BEGIN:VEVENT
+UID:b07e3bda-f763-46f6-84a5-236d0b4f77ff@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261102
+SUMMARY:🏆 UEFA Futsal Champions League - Main Round
+DESCRIPTION:Офіційне вікно UEFA\; точні пари/час залежать від жеребкування та організатора.
+END:VEVENT
+BEGIN:VEVENT
+UID:4890383b-c828-4f84-83ad-0a5f17ef8932@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:🏆 UEFA Futsal Champions League - Round of 16\, first leg
+DESCRIPTION:Офіційне вікно UEFA\; точні пари/час залежать від жеребкування та організатора.
+END:VEVENT
+BEGIN:VEVENT
+UID:6e1e9aea-83fb-48f6-9a43-d16023b3ce12@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:🏆 UEFA Futsal Champions League - Round of 16\, second leg
+DESCRIPTION:Офіційне вікно UEFA\; точні пари/час залежать від жеребкування та організатора.
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e8aa9e-aed6-44ac-ba57-c4fc1a662bfc@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:🏆 UEFA Futsal Champions League - Quarter-finals\, first leg
+DESCRIPTION:Офіційне вікно UEFA\; точні пари/час залежать від жеребкування та організатора.
+END:VEVENT
+BEGIN:VEVENT
+UID:4d0cb2ca-5d20-42c1-880f-ebcc9027fa41@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:🏆 UEFA Futsal Champions League - Quarter-finals\, second leg
+DESCRIPTION:Офіційне вікно UEFA\; точні пари/час залежать від жеребкування та організатора.
+END:VEVENT
+BEGIN:VEVENT
+UID:25de3873-c95d-4925-a0c7-6f510602dc17@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:🏆 UEFA Futsal Champions League - Finals
+DESCRIPTION:Офіційне вікно UEFA\; точні пари/час залежать від жеребкування та організатора.
+END:VEVENT
+BEGIN:VEVENT
+UID:188ba05c-3ab1-4319-9978-09c0cdd94820@futsal-calendar
+DTSTAMP:20260819T232000Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20261221
+SUMMARY:🇧🇷 LNF 2026 - сезон
+DESCRIPTION:LNF 2026: сезонний період. Повна майбутня таблиця LNF не була доступна в машинно-читаному вигляді під час формування цього файлу.
+END:VEVENT
+END:VCALENDAR
